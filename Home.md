@@ -19,18 +19,33 @@ Max notes (64 bit file): [[Note Limits for MIDI Players|8 Million / 1GB File]]
 
 '''Pros'''
 *Open source program.
+
 *Visualized and easy to use.
+
 *Very fast to seek.
+
 *Always give the right output(e.g. piano pedal).
+
 *Use Longmsg event to acclerate output to midi driver.
+
 *Requires very few memory space when use file (less than 10M).
+
 *Uses unique color to display chord information
+
 *Can also display individual colors through tracks and channels.
+
 *Uses different threads to play MIDI events and draw graphics.
+
 '''Cons'''
+
 *Requires a lot of time and space to load.
+
 *Only available on the Windows Platform
 
+
+
 '''Trivia'''
+
 *Uses the Windows GUI to draw graphics.
+
 *The loading speed is about 1 Million notes per second.
